@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="jagadish-cx-safeguard-checkpoint-lab"
+version="0.1.0"
+description="Offline deterministic CX Safeguard Checkpoint Lab"
+requires-python=">=3.10"
+dependencies=[]
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+pythonpath=["src"]
+testpaths=["tests"]
